@@ -8,6 +8,8 @@ Generic remarks regarding UX, for instance: navigation, drill-down, look & feel 
 
 * add 'powered-by' logo 
 
+* give more test data
+
 ## Login page
 
 * should not be a pop-up
