@@ -22,6 +22,13 @@ Feedback regarding making appointments with doctors as a patient, managing patie
 
 * in search row show only info regarding doctor: picture, evaluation, street, nearest free days, actions
 
+* visit details: 
+
+  --> top: info about doctor + visit details, should be minimized when scrolling down to calendar
+
+  --> calendar data should be refreshed (polling or web-sockets)
+
+  --> calendar should display only working hours set for doctor
 
 ## Patient visits
 
