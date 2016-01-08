@@ -6,6 +6,8 @@ Generic remarks regarding UX, for instance: navigation, drill-down, look & feel 
 
 * don't use pop-up (or keep it to absolute minimum) 
 
+* add 'powered-by' logo 
+
 ## Login page
 
 * should not be a pop-up
